@@ -1,1 +1,3 @@
-Bienvenido a la wiki de cybertcode
+### Bienvenido a la wiki de cybertcode
+## Instalación
+[Instalación](instalacion)
